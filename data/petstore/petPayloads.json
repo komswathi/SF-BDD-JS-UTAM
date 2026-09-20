@@ -1,0 +1,45 @@
+{
+  "createPet": {
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json"
+    },
+    "params": {},
+    "body": {
+      "id": 100001,
+      "category": { "id": 1, "name": "Dogs" },
+      "name": "Buddy",
+      "photoUrls": ["https://example.com/photos/buddy.jpg"],
+      "tags": [{ "id": 1, "name": "friendly" }],
+      "status": "available"
+    }
+  },
+  "updatePet": {
+    "headers": {
+      "Content-Type": "application/json",
+      "Accept": "application/json"
+    },
+    "params": {},
+    "body": {
+      "id": 100001,
+      "category": { "id": 1, "name": "Dogs" },
+      "name": "Buddy Updated",
+      "photoUrls": ["https://example.com/photos/buddy.jpg"],
+      "tags": [{ "id": 1, "name": "friendly" }],
+      "status": "sold"
+    }
+  },
+  "getPetById": {
+    "headers": {
+      "Accept": "application/json"
+    },
+    "params": {}
+  },
+  "deletePet": {
+    "headers": {
+      "Accept": "application/json",
+      "api_key": "special-key"
+    },
+    "params": {}
+  }
+}
