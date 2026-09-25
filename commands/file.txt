@@ -1,4 +1,7 @@
-{
+document.querySelectorAll('search_dialog-instant-results-list, search_dialog-instant-result-item')
+  .forEach(el => console.log(el.tagName, '-> shadow:', !!el.shadowRoot));
+
+  {
   "description": {
     "author": "Salesforce",
     "text": [
