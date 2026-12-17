@@ -124,3 +124,9 @@ SF_ORG_URL=https://orgfarm-caf1480b47-dev-ed.develop.lightning.force.com
 DOCKER_ENV=true
 HEADLESS=false
 BROWSER=CHROME
+
+
+npx appium --base-path / --port 4723
+npx appium driver install windows
+npm run test:mainframe -- --cucumberOpts.tagExpression='@mainframe'
+https://github.com/appium/appium-inspector/releases
